@@ -10,7 +10,7 @@ source:
   sha256: 0f021c7d343bde42ca25dbe5599cb5609cfe8716a95bebc1feabdb54a83f1e6a
 
 build:
-  number: 0
+  number: 1
   run_exports:
     - {{ pin_subpackage('libmetatensor-torch', max_pin='x.x') }}
 
