@@ -9,6 +9,6 @@ cxx_compiler:
 cxx_compiler_version:
 - '2022'
 libtorch:
-- '2.14'
+- '2.15'
 target_platform:
 - win-64
